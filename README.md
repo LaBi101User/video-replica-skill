@@ -124,6 +124,6 @@ $PY scripts/swap.py --source source_face.png --target cand_a.mp4 --out cand_a_sw
 
 ## 许可证
 
-MIT（占位，正式发布前由仓库所有者确认）。
+MIT，见仓库根目录 [LICENSE](LICENSE) 文件。
 注意：`scripts/` 中换脸/姿态所依赖的第三方模型（buffalo_l、inswapper、GFPGAN 等）
 各自有其许可证与使用条款，不随本仓库分发，使用前请查其官方说明。
