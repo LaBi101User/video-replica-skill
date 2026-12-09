@@ -1,0 +1,34 @@
+# 模型文件（只从官方源自行下载，不入库）
+*.onnx
+*.pth
+models/
+scripts/models/
+
+# 虚拟环境
+venv/
+pose_env/
+.venv/
+
+# 视频与媒体产物
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# 运行产物
+run.log
+screen_results.json
+state.json
+PROGRESS.md
+work/
+qc/
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store

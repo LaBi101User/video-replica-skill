@@ -1,0 +1,12 @@
+# 真人舞蹈复刻技能包 — Python 依赖
+# 版本为产线本机实测口径（Python 3.12.3 / ffmpeg 8.1.2 系统包），其它版本未逐一验证。
+# 姿态环境（pipeline.py / kinematic_screen.py / white_model.py）：
+mediapipe==0.10.18
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+# 换脸环境（swap.py；可与姿态环境分开建 venv）：
+insightface==2.1
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+# 注意：换脸 venv 实测 numpy 为 2.5.5，与姿态环境的 1.26.4 不同；
+# 两个环境分开建可避免 mediapipe 与 insightface 的 numpy 口径冲突。
